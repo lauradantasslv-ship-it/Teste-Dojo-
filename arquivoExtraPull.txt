@@ -1,0 +1,1 @@
+Quero que vocês tentem fazer pull pelo VS Code porque é importante também, não só pelo git bash.
